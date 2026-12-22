@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#090a0d" />
+    <title>R9 — Ronaldo Nazário Highlights</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23090a0d%22 stroke=%22%23d8ff3e%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2224%22 font-weight=%22700%22 fill=%22%23d8ff3e%22>R9</text></svg>" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" aria-label="Go home">
+          <span class="brand-mark">R9</span>
+          <span class="brand-name">RONALDO NAZÁRIO</span>
+        </button>
+        <button class="install-button" id="installApp" aria-label="Install R9">
+          <span>＋</span><span class="install-label">Install</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-noise"></div>
+          <div class="hero-content">
+            <div class="eyebrow"><span></span> FREE HIGHLIGHT ARCHIVE</div>
+            <h1>R9.<br />Pure instinct.</h1>
+            <p>Shorts, goals and one editor’s pick<br />for every year of the phenomenon.</p>
+          </div>
+          <div class="hero-silhouette" aria-hidden="true">
+            <div class="number">9</div>
+          </div>
+        </section>
+
+        <section class="filters" aria-label="Highlight categories">
+          <button class="filter active" data-filter="all">Year picks</button>
+          <button class="filter" data-filter="shorts">Shorts</button>
+          <button class="filter" data-filter="goals">Goals</button>
+          <button class="filter" data-filter="dribbles">Skills</button>
+        </section>
+
+        <section class="section-heading">
+          <div>
+            <p id="sectionEyebrow">1993 — 2011</p>
+            <h2 id="sectionTitle">One moment every year</h2>
+          </div>
+          <span class="free-tag">FREE · NO ACCOUNT</span>
+        </section>
+
+        <div class="year-grid" id="yearGrid" aria-label="Choose a year"></div>
+        <section class="cards" id="cards" aria-live="polite"></section>
+
+        <section class="career-strip" id="career">
+          <div class="career-heading">
+            <p>THE JOURNEY</p>
+            <h2>Across every stage</h2>
+          </div>
+          <div class="career-list">
+            <button class="career-item" data-club="psv">
+              <span class="club-badge psv-badge">PSV</span>
+              <span><strong>PSV Eindhoven</strong><small>1994 — 1996</small></span>
+              <span class="arrow">›</span>
+            </button>
+            <button class="career-item" data-club="barcelona">
+              <span class="club-badge barca-badge">FCB</span>
+              <span><strong>FC Barcelona</strong><small>1996 — 1997</small></span>
+              <span class="arrow">›</span>
+            </button>
+            <button class="career-item" data-club="inter">
+              <span class="club-badge inter-badge">INT</span>
+              <span><strong>Inter Milan</strong><small>1997 — 2002</small></span>
+              <span class="arrow">›</span>
+            </button>
+            <button class="career-item" data-club="realmadrid">
+              <span class="club-badge madrid-badge">RM</span>
+              <span><strong>Real Madrid</strong><small>2002 — 2007</small></span>
+              <span class="arrow">›</span>
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-nav="home">
+          <svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+          <span>Home</span>
+        </button>
+        <button class="nav-item" data-nav="shorts">
+          <svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>
+          <span>Shorts</span>
+        </button>
+        <button class="nav-item" data-nav="saved">
+          <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+          <span>Saved</span>
+        </button>
+      </nav>
+    </div>
+
+    <dialog id="videoDialog">
+      <div class="dialog-shell">
+        <button class="dialog-close" aria-label="Close">×</button>
+        <div class="dialog-preview">
+          <span class="dialog-play">▶</span>
+        </div>
+        <div class="dialog-body">
+          <p class="dialog-club" id="dialogClub"></p>
+          <h3 id="dialogTitle"></h3>
+          <p id="dialogMeta"></p>
+          <button class="watch-button" id="watchButton">Watch on YouTube <span>↗</span></button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "R9 — Ronaldo Nazário Highlights",
+  "short_name": "R9",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090a0d",
+  "theme_color": "#090a0d",
+  "description": "Free Ronaldo Nazário highlights, shorts and one featured moment for every year from 1993 to 2011.",
+  "icons": [
+    { "src": "icons/r9-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/r9-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
