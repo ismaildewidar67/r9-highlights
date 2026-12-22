@@ -6,6 +6,8 @@ A free, installable web app with one featured Ronaldo Nazário highlight for eve
 
 Open the public app in a mobile browser and choose **Install** or **Add to Home Screen**. R9 has no sign-in, email, or Google account requirement. The app shell can be cached on the device; video searches require an internet connection.
 
+The branded one-button download page is `download.html`; it downloads the included R9 package.
+
 Highlight buttons search YouTube for publicly available clips. R9 does not host or redistribute video footage.
 
 ## Run locally
